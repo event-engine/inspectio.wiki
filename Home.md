@@ -4,4 +4,4 @@ Cross-functional teams, collaboration and experiments are key drivers to innovat
 
 With InspectIO you can digitize your storming. Model together in a (remote) team. Invite people to your board and try realtime collaboration.
 
-The wiki documents key features of InspectIO and answers to FAQs.
+The wiki documents key features of InspectIO and answers FAQs.
