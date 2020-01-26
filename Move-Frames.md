@@ -4,6 +4,6 @@ They are special elements used for grouping and they can become big. To be able 
 
 ## How it works
 
-![Move BC](/images/bc_move.gif)
+[[/images/bc_move.gif|Move BC]]
 
 As you can see in the GIF, the border of a frame gets highlighted when the mouse pointer is close to it. You need to select the frame, move your mouse next to border, so that the pointer turns into a hand and only then you're able to move the frame. Don't worry if it is a bit tricky at the beginning. You should get used to it quickly and it really helps to navigate quickly on the board.
