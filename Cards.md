@@ -19,3 +19,7 @@ After a horizontal rule text alignment switches from **centered** to **left alig
 ### Autosize
 
 Card size changes automatically according to the text. Wrodwrap is used for automatic line breaks. This means, that as long as words are not longer than the currently available width, only the height of a Card will change. You can manually resize a Card to adjust the width. If you press **Ctrl-Key** (Cmd on Mac) while resizing, the aspect ratio of the card is fixed.
+
+## Connecting Cards
+
+![Connect Cards](https://github.com/event-engine/inspectio/blob/master/assets/connect_with_arrow.gif)
