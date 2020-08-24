@@ -18,7 +18,7 @@ It's ok to duplicate cards on a board to improve readability. Too many arrows ma
 
 [[/images/meta_copy_metadata.gif|Copy Metadata]]
 
-**Lookup is based on card type and name**. For the latter it is important to note that InspectIO treats everything above the first horizontal ruler as [the name of a card](/Cards#horizontal-rulers). This allows you to add notes, examples and other information that should be visible for all.
+**Lookup is based on card type and name**. For the latter it is important to note that InspectIO treats everything above the first horizontal ruler as [the name of a card](https://github.com/event-engine/inspectio/wiki/Cards#horizontal-rulers). This allows you to add notes, examples and other information that should be visible for all.
 
 ## Follow Connections
 
