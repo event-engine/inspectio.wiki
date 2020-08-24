@@ -1,6 +1,6 @@
 ## Purpose
 
-InspectIO bridges the gap between problem and solution space. Start from a High Level Event Storming and walk all the way down to a detailed solution. Therefor, InspectIO offers advanced documentation features like **Metadata**support for most of the elements available on a board.
+InspectIO bridges the gap between problem and solution space. Start from a High Level Event Storming and walk all the way down to a detailed solution. Therefor, InspectIO offers advanced documentation features like **Metadata** support for most of the elements available on a board.
 
 Metadata is useful to document technical details like message schema or information for the code generator (@todo: add link), without distracting non-technical team members, when working together on a board.
 
