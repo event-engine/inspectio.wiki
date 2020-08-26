@@ -26,5 +26,5 @@ Within a Bounded Context Frame you can further group elements that document a sp
 This means, that you can nest Features Frames in Bounded Context Frames, and put Cards and other elements into them. This structure is then visible in the layers tree and gives you an higher level overview when zooming out.
 
  
-[[/images/layers_folder_structure.gif|Folder Structure]
+[[/images/layers_folder_structure.gif|Folder Structure]]
 
