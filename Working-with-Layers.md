@@ -62,3 +62,5 @@ The `edit` button in the layer context menu actives an inline edit for the layer
 Layers can also be deleted if you no longer need them, except the default one (see above). A quick confirmation saves you from fast unwanted clicks without getting to much in your way.
 
 [[/images/layers_delete.gif|Move into Layer]]
+
+_Wondering what the confirmation question is when deleting a layer? Don't worry, recording was done while working in browser with German language configured. We also have an English translation that is: Really? YES NO_
