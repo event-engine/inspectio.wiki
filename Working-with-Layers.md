@@ -31,7 +31,7 @@ This means, that you can nest Features Frames in Bounded Context Frames, and put
 
 When hovering over a layer in the tree a context menu appears with some options. You can lock or unlock layers, which means that no one can edit elements on that layer while it's locked.
 
-If you hide a layer, this only effects your lokal board (while locking is immediately synced with remote boards). Otherwise it would be to confusing if two people work on the same board at the same time and one just hides a layer the other person is currently working with. Of course this can also happen with locking, but it is less likely and hopefully also less confusing. But yeah, use both options wisely and talk to your peers! Anyway, if you want to hide layers for all team members, you can use the `share` button on the right side above the layer tree. The button is only active if you have visibility settings different to the global settings currently active on the board.
+If you hide a layer, this only effects your lokal board (while locking is immediately synced with remote boards). Otherwise it would be too confusing if two people work on the same board at the same time and one just hides a layer the other person is currently working with. Of course this can also happen with locking, but it is less likely and hopefully also less confusing. But yeah, use both options wisely and talk to your peers! Anyway, if you want to hide layers for all team members, you can use the `share` button on the right side above the layer tree. The button is only active if you have visibility settings different to the global settings currently active on the board.
 
 [[/images/layers_show_lock.gif|Folder Structure]]
 
