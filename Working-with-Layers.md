@@ -55,7 +55,7 @@ If you double click an active layer without any selection on the board, the fold
 
 [[/images/layers_move_into_layer.gif|Move into Layer]]
 
-**Update**
+**Update:**
 We added an alternative way to move current selection into the active layer. You'll find a button next to the plus icon above the layer tree. It gets active whenever you select elements on the board and a click on it moves the selection into the currently active layer. The folder icon of the active layer turns orange for a second, just the same as with a double click.
 
 [[/images/layers_copy_to_layer_btn.png|Move into Layer Btn]]
