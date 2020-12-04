@@ -2,4 +2,4 @@ If you encounter performance problems on large boards or during video calls, you
 
 Effects turned off means your browser has less expensive tasks to do. This saves CPU and therefor also battery time.
 
-Disadvantage of course is, that you no longer get this high level view. Use the navigation tree and the search in the left sidebar to still find the information you're looking for.
+Disadvantage of course is, that you no longer get this high level view. Use the navigation tree and search in the left sidebar to still find the information you're looking for.
