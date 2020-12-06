@@ -10,3 +10,5 @@ Switching between Normal and Lite Mode can be done in the workspace top menu. It
 |---|:------:|:-------------------:|:------------:|:-------------:|
 | [[/images/normal_mode.png]]  | Normal |          ✅          |       ✅      |      ❌      |
 | [[/images/lite_mode.png]]  |  Lite  |          ❌          |       ❌      |      ✅      |
+
+__The chosen mode is persisted across sessions. If you prefer to always work in Lite Mode, you can set it once.__
