@@ -6,5 +6,5 @@ Disadvantage of course is, that you no longer get the high level overview. Use t
 
 |   |  Mode  | High Level Overview | Font Scaling | Performance |
 |---|:------:|:-------------------:|:------------:|-------------|
-| [[/images/normal_mode.png|Normal Mode]]  | Normal |          ✅          |       ✅      |      ❌      |
-| [[/images/lite_mode.png|Lite Mode]]  |  Lite  |          ❌          |       ❌      |      ✅      |
+| [[/images/normal_mode.png]]  | Normal |          ✅          |       ✅      |      ❌      |
+| [[/images/lite_mode.png]]  |  Lite  |          ❌          |       ❌      |      ✅      |
