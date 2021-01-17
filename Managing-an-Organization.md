@@ -43,4 +43,6 @@ You can promote guests to organization members.
 [[/images/orga_promote_member.gif|Promote to member]]
 
 
+## Migration
 
+You've created an organization and now want to move boards and teams to it? No problem, switch to your private workspace using the workspace select in the sidebar below the organization item. You'll find an option to move your boards and teams to an organization on the "Board Edit" and "Team Management" pages.
