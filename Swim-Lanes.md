@@ -1,0 +1,3 @@
+Bounded Context and Feature Frames hide their content when zooming out. If you want to use them as swim lanes, you might want to always see the content. Therefore we added the option to turn off zoom effect on a specific frame. Right click on a Bounded Context or Feature and check "Swim Lane" in the context menu.
+
+_Tipp: If "Swim Lane" is checked the font size of Bounded Context labels will still scale, while Feature labels will not scaled. So you can choose which variant you prefer. If both don't suit your needs just leave the label empty and work with free text instead._
