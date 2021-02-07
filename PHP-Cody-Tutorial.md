@@ -16,10 +16,9 @@ PHPUnit is used to validate the results.
 mkdir cody-tutorial
 cd cody-tutorial
 ```
-2. Clone coding bot and exercises from Github
+2. Clone exercises from Github
 
 ```bash
-git clone https://github.com/event-engine/php-inspectio-cody.git
 git clone https://github.com/event-engine/php-iio-cody-tutorial.git
 ```
 3. Install tutorial dependencies
@@ -32,10 +31,19 @@ docker-compose run --rm composer install
 4. Setup coding bot
 
 ```bash
-cd ../php-inspectio-cody
+# Change back to root directory cody-tutorial
+cd ..
+
+# Install Cody Server using composer
+docker run --rm -it \
+    -v $(pwd):/app \
+    -u $(id -u ${USER}):$(id -g ${USER}) \
+    prooph/composer:7.4 create-project -s dev --remove-vcs event-engine/php-inspectio-cody /app/php-inspectio-cody
+
+# Change into server directory and prepare first start
+cd php-inspectio-cody
 cp .env.dist .env # Adjust UID in .env if needed
 cp app.env.dist app.env
-docker run --rm -it -v $(pwd):/app prooph/composer:7.4 install
 ./dev.sh
 ``` 
 
