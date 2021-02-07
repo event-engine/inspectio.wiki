@@ -38,7 +38,11 @@ cd ..
 docker run --rm -it \
     -v $(pwd):/app \
     -u $(id -u ${USER}):$(id -g ${USER}) \
-    prooph/composer:7.4 create-project -s dev --remove-vcs event-engine/php-inspectio-cody /app/php-inspectio-cody
+    prooph/composer:7.4 create-project \
+        -s dev \
+        --remove-vcs \
+        event-engine/php-inspectio-cody \
+        /app/php-inspectio-cody
 
 # Change into server directory and prepare first start
 cd php-inspectio-cody
