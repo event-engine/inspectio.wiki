@@ -2,7 +2,7 @@ InspectIO can connect to a coding bot called **Cody**. With its help you can gen
 
 ## Preparation
 
-We've prepared a repository containing some exercises. 
+We've prepared a [repository](https://github.com/event-engine/php-iio-cody-tutorial) containing some exercises. 
 
 Please make sure you have installed [Docker](https://docs.docker.com/install/ "Install Docker")
 and [Docker Compose](https://docs.docker.com/compose/install/ "Install Docker Compose") to execute the exercises.
