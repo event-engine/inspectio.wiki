@@ -48,8 +48,13 @@ use EventEngine\InspectioCody\Http\Message\Response;
 use EventEngine\InspectioGraphCody\Node;
 use stdClass;
 
-final class CommandHook extends BaseHook
+final class CommandHook extends BaseHook //BaseHook provides some helper methods like writeFile()
 {
+    /**
+     * @param  Node     $command Information about Command sticky received from InspectIO event map
+     * @param  stdClass $context Context object populated in codyconfig.php
+     * @return CodyResponse      Response sent back to InspectIO, shown in Cody Console
+     */
     public function __invoke(Node $command, stdClass $context): CodyResponse
     {
         $commandName = $command->name();
@@ -70,7 +75,10 @@ final class CommandHook extends BaseHook
 
         $this->writeFile($code, $commandPath);
 
-        return Response::fromCody("Command \"{$commandName}\" generated", ["Command written to {$commandPath}"]);
+        return Response::fromCody(
+            "Command \"{$commandName}\" generated", 
+            ["Command written to {$commandPath}"]
+        );
     }
 }
 
