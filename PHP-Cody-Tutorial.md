@@ -121,7 +121,7 @@ return new CodyConfig(
 
 8. Restart Cody
 
-Finally let's restart cody so that our changes take effect:
+Finally let's restart **Cody** so that our changes take effect:
 
 ```bash
 docker-compose stop && docker-compose up -d
