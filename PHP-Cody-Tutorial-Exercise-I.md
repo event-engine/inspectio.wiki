@@ -1,4 +1,4 @@
-In the [tutorial preparation] we've set up folder structure, exercises, InspectIO tutorial board and **Cody**. Your folder structure should look like this:
+In the [tutorial preparation](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial) we've set up folder structure, exercises, InspectIO tutorial board and **Cody**. Your folder structure should look like this:
 
 ```
 cody-tutorial
