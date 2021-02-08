@@ -126,3 +126,7 @@ Finally let's restart **Cody** so that our changes take effect:
 ```bash
 docker-compose stop && docker-compose up -d
 ```
+
+### Recap Preparation
+
+**Cody** is a http server running in a docker container on your local machine. InspectIO can connect to it using `/connect [server address]` in the **Cody Console**. `codyconfig.php` is the central place to configure code generation. Generated code needs to be written to a target repository. We can use a docker volume mount to give **Cody** access to our project repository. In the tutorial our project is represented by `php-iio-cody-tutorial`, which contains a PHPUnit test case for each exercise to validate that the generated code looks like the expected one.  
