@@ -135,4 +135,6 @@ Awesome, it works! Rerun `docker-compose run --rm composer exercise1` in `cody-t
 
 ## Recap Exercise I
 
-In exercise I we implemented our first **Cody Hook** and registered it in `codyconfig.php`. The hook is called with information received from an InspectIO event map and with a user defined context object, which can be used to pass configuration options (like a source path) to each hook. We can trigger the hook from InspectIO by selecting an appropriate sticky on an event map and **Trigger Cody** from context menu. 
+In exercise I we implemented our first **Cody Hook** and registered it in `codyconfig.php`. The hook is called with information received from an InspectIO event map and with a user defined context object, which can be used to pass configuration options (like a source path) to each hook. We can trigger the hook from InspectIO by selecting an appropriate sticky on an event map and **Trigger Cody** from context menu.
+
+[Next - Exercise II](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-II)
