@@ -19,12 +19,12 @@ cd cody-tutorial
 2. Clone exercises from Github
 
 ```bash
-git clone https://github.com/event-engine/php-iio-cody-tutorial.git
+git clone https://github.com/event-engine/php-iio-cody-tutorial.git exercises
 ```
-3. Install tutorial dependencies
+3. Install exercises dependencies
 
 ```bash
-cd php-iio-cody-tutorial
+cd exercises
 docker-compose run --rm composer install 
 ``` 
 
@@ -42,10 +42,10 @@ docker run --rm -it \
         -s dev \
         --remove-vcs \
         event-engine/php-inspectio-cody \
-        /app/php-inspectio-cody
+        /app/cody-bot
 
-# Change into server directory and prepare first start
-cd php-inspectio-cody
+# Change into bot directory and prepare first start
+cd cody-bot
 cp .env.dist .env # Adjust UID in .env if needed
 cp app.env.dist app.env
 ./dev.sh
@@ -53,7 +53,7 @@ cp app.env.dist app.env
 
 5. Create cody tutorial board on InspectIO and test connection
 
-You can use the [InspectIO free version](https://event-engine.io/free-inspectio/) for the tutorial (no login required). 
+You can use [InspectIO free version](https://event-engine.io/free-inspectio/) for the tutorial (no login required). 
 
 _InspectIO is a modeling tool specifically designed for remote Event Storming. It ships with realtime collaboration features for teams (only available in paid version). The free version is a standalone variant without any backend connection. Your work is stored in local storage and can be exported. It is hosted on Github Pages and has the same code generation capabilities as the SaaS version._
 
@@ -63,9 +63,9 @@ Finally type "**/help**" in the console to let Cody explain the basic functional
 
 [[/images/cody_tutorial_connect.gif|Connect to Cody]]
 
-6. Mount exercises to Cody Server
+6. Mount exercises to Cody Bot
 
-The Cody Server (coding bot) runs in a docker container. To be able to generate source code it needs access to a code repository. In our case this is the `php-iio-cody-tutorial` repository. We can mount the directory to the server by modifying `docker-compose.yml` located in the server repository `php-inspectio-cody`:
+The Cody Server (coding bot) runs in a docker container. To be able to generate source code it needs access to a code repository. In our case this is the `exercises` repository. We can mount the directory to the server by modifying `docker-compose.yml` located in the server repository `cody-bot`:
 
 ```yaml
 version: '2'
@@ -76,7 +76,7 @@ services:
     volumes:
       - .:/app
      # ADD THE FOLLOWING LINE:
-      - ../php-iio-cody-tutorial:/exercises
+      - ../exercises:/exercises
     user: ${UID}
     ports:
       - 3311:8080
@@ -87,7 +87,7 @@ services:
 
 7. Prepare codyconfig
 
-The Cody Server is a proxy to your own code generation logic. More on that in a second. A central `codyconfig.php` file tells **Cody** what to do when it receives tasks from InspectIO. As a first step we register the newly mounted `/exercises` directory in a _context object_ as a base path for all generated code files. Open `php-inspectio-cody/codyconfig.php` and modify it like this:
+**Cody** is a proxy to your own code generation logic. More on that in a second. A central `codyconfig.php` file tells **Cody** what to do when it receives tasks from InspectIO. As a first step we register the newly mounted `/exercises` directory in a _context object_ as a base path for all generated code files. Open `cody-bot/codyconfig.php` and modify it like this:
 
 ```php
 <?php
@@ -129,6 +129,6 @@ docker-compose stop && docker-compose up -d
 
 ### Recap Preparation
 
-**Cody** is a http server running in a docker container on your local machine. InspectIO can connect to it using `/connect [server address]` in the **Cody Console**. `codyconfig.php` is the central place to configure code generation. Generated code needs to be written to a target repository. We can use a docker volume mount to give **Cody** access to our project repository. In the tutorial our project is represented by `php-iio-cody-tutorial`, which contains a PHPUnit test case for each exercise to validate that generated code looks like the expected one.
+**Cody** is a http server running in a docker container on your local machine. InspectIO can connect to it using `/connect [server address]` in the **Cody Console**. `codyconfig.php` is the central place to configure code generation. Generated code needs to be written to a target repository. We can use a docker volume mount to give **Cody** access to our project repository. In the tutorial our project is represented by `exercises`, which contains a PHPUnit test case for each exercise to validate that generated code looks like the expected one.
 
 [Next - Exercise I](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-I)  
