@@ -23,7 +23,7 @@ _Note: Use `dev.sh` to start **Cody**. After that you can use docker-compose com
 
 Navigate to the tutorial project in a **second** console `cd cody-tutorial/exercises` and run the first exercise using `docker-compose run --rm composer exercise1`
 
-[[/images/cody_tutorial_failing_exercise_1.gif|Failing Exercise 1]]
+[[/images/cody_tutorial_failing_exercise_1.png|Failing Exercise 1]]
 
 Of course the test case is failing. it is looking for a **Command** called **RegisterUser** and that's the first class we want to generate from an InspectIO event map. You might have noticed the commented hooks in `codyconfig.php`. What we need is a `CommandHook`, so let's create one!
 
