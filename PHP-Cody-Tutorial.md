@@ -127,6 +127,8 @@ Finally let's restart **Cody** so that our changes take effect:
 docker-compose stop && docker-compose up -d
 ```
 
+_Please Note: Restarting the docker container is only needed because we've added a volume mount in docker-compose.yml. When adding or changing something in the Cody Bot source code a file watcher takes care of restarting the server._
+
 ### Recap Preparation
 
 **Cody** is a http server running in a docker container on your local machine. InspectIO can connect to it using `/connect [server address]` in the **Cody Console**. `codyconfig.php` is the central place to configure code generation. Generated code needs to be written to a target repository. We can use a docker volume mount to give **Cody** access to our project repository. In the tutorial our project is represented by `exercises`, which contains a PHPUnit test case for each exercise to validate that generated code looks like the expected one.
