@@ -6,15 +6,15 @@ Execute `docker-compose run --rm composer exercise2` to see what we have to do n
 
 [[/images/cody_tutorial_failing_exercise_2.png|Failing Exercise 2]]
 
-We're asked to add an `id` and a `name` property (both of type `string`) to the `AddBuilding` command. Now it would be easy to just open the class and add those two properties. But we should expand our code generation logic instead. This has some significant advantages:
+We're asked to add a `buildingId` and a `name` property (both of type `string`) to the `AddBuilding` command. Now it would be easy to just open the class and add those two properties. But we should expand our code generation logic instead. This has some significant advantages:
 
 - an InspectIO event map acts as documentation
 - one can generate contracts like an OpenAPI schema from Card Metadata
-- it easier to discuss and design new features or refactorings when such details are included on the event map
+- it is easier to discuss and design new features or refactorings when such details are included on the event map
 
 ## Expand Command Hook Logic 
 
-Ok let's use a simple code generator implementation first, to understand the basics. In a later tutorial part we'll look at some useful libraries to build advanced code generation logic.
+Ok let's use a simple code generator implementation first, to understand the basics. In a later tutorial part we'll look at some useful libraries that provide abstractions for advanced use cases.
 
 Change the command hook in `cody-tutorial/cody-bot/src/Hook/CommandHook.php` like this:
 
@@ -89,7 +89,7 @@ Now we can switch to InspectIO and set the following metadata in JSON format to 
 
 ```json
 {
-  "id": "string",
+  "buildingId": "string",
   "name": "string"
 }
 ```
