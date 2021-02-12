@@ -14,7 +14,7 @@ We're asked to add a `buildingId` and a `name` property (both of type `string`) 
 
 ## Expand Command Hook Logic 
 
-Ok let's use a simple code generator implementation first, to understand the basics. In a later tutorial part we'll look at some useful libraries that provide abstractions for advanced use cases.
+Ok let's use a simple code generator implementation first to understand the basics. In a later tutorial part we'll look at some useful libraries that provide abstractions for advanced use cases.
 
 Change the command hook in `cody-tutorial/cody-bot/src/Hook/CommandHook.php` like this:
 
