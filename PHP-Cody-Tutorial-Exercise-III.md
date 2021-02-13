@@ -1,6 +1,6 @@
 [Exercise II](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-II) introduced Card Metadata and how it can be used to provide additional information to a Cody Hook. 
 
-One last basic concept is missing to complete the picture. On an InspectIO event map you model message flows, behavior, business processes. Different objects interact with each other for example by exchanging messages like commands and events. A Cody Hook can make use of this information to assist developers by generating all required glue code if not a fully working implementation (depends on complexity).
+One last basic concept is missing to complete the picture. On an InspectIO event map you model message flows, behavior, business processes. Different objects interact with each other by exchanging messages like commands and events. A Cody Hook can make use of this information to assist developers by generating all required glue code if not a fully working implementation (depends on complexity).
 
 ## Task
 
@@ -174,3 +174,7 @@ Trigger Cody with the `Building` aggregate card in InspectIO and run exercise II
 
 
 [[/images/cody_tutorial_succeeding_exercise_3.png|Succeeding Exercise 3]]
+
+## Recap Exercise III
+This exercise introduced the last basic building block: **Connections between cards**. Depending on arrow direction on InspectIO a connected card appears either in the `sources` or `targets` collection of the `Node` passed to a hook. It's important to keep in mind that a hook only has access to directly connected cards. 
+
