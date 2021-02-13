@@ -4,7 +4,7 @@ One last basic concept is missing to complete the picture. On an InspectIO event
 
 ## Task
 
-We start again by looking at the failing test case for the exercise: `docker-compose run --rm composer exercise3`
+We start again by looking at the failing test case for exercise III: `docker-compose run --rm composer exercise3`
 
 [[/images/cody_tutorial_failing_exercise_3.png|Failing Exercise 3]]
 
