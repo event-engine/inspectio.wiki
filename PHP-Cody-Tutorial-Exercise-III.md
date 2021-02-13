@@ -178,3 +178,4 @@ Trigger Cody with the `Building` aggregate card in InspectIO and run exercise II
 ## Recap Exercise III
 This exercise introduced the last basic building block: **Connections between cards**. Depending on arrow direction on InspectIO a connected card appears either in the `sources` or `targets` collection of the `Node` passed to a hook. It's important to keep in mind that a hook only has access to directly connected cards. 
 
+[Next - Exercise IV](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-IV)
