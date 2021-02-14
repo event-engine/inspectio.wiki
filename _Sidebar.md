@@ -1,4 +1,4 @@
-## InsectIO
+## InspectIO
 
 [Introduction Slides](https://slides.com/prooph/deck/fullscreen)
 
