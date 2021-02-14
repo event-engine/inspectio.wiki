@@ -107,4 +107,4 @@ _Please Note: Restarting the docker container is only needed because we've added
 
 **Cody** is a http server running in a docker container on your local machine. InspectIO can connect to it using `/connect [server address]` in the **Cody Console**. `codyconfig.ts` is the central place to configure code generation. Generated code needs to be written to a target repository. We can use a docker volume mount to give **Cody** access to our project repository. In the tutorial our project is represented by `exercises`, which contains a Jest test case for each exercise to validate that generated code looks like the expected one.
 
-[Next - Exercise I](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-I)  
+[Next - Exercise I](https://github.com/event-engine/inspectio/wiki/Node.js-Cody-Tutorial-Exercise-I)  
