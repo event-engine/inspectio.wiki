@@ -1,4 +1,4 @@
-InspectIO can connect to a coding bot called **Cody**. With its help you can generate working code from an event map. Check out the slide deck [From Event Storming to Working Code](http://slides.com/prooph/event-driven-development) for a quick overview. This tutorial guides you through the first steps. You'll learn the basics as well as customizing code generation to suit your needs.
+[InspectIO](https://github.com/event-engine/inspectio) can connect to a coding bot called **Cody**. With its help you can generate working code from an event map. Check out the slide deck [From Event Storming to Working Code](http://slides.com/prooph/event-driven-development) for a quick overview. This tutorial guides you through the first steps. You'll learn the basics as well as customizing code generation to suit your needs.
 
 _This tutorial is also available for our [Node.js Cody Bot](https://github.com/event-engine/inspectio/wiki/Node.js-Cody-Tutorial)_
 
