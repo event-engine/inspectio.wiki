@@ -4,7 +4,9 @@ One last basic concept is missing to complete the picture. On an InspectIO event
 
 ## Task
 
-We start again by looking at the failing test case for exercise III: `docker-compose run --rm exercises npm run exercise3`
+We start again by looking at the failing test case for exercise III: 
+
+`docker-compose run --rm exercises npm run exercise3`
 
 [[/images/node_cody_tutorial_failing_exercise_3.png|Failing Exercise 3]]
 
@@ -20,7 +22,9 @@ If you think the hook is ready, switch to InspectIO, add an aggregate card with 
 
 [[/images/node_cody_tutorial_building_aggregate.gif|Building Aggregate]]
 
-Did it work? You can verify the result by executing `docker-compose run --rm exercises npm run exercise3` again. 
+Did it work? You can verify the result by executing: 
+
+`docker-compose run --rm exercises npm run exercise3` again. 
 
 [[/images/node_cody_tutorial_failing_exercise_3_handling_function.png|Failing Exercise 3 Function missing]]
 
@@ -114,7 +118,9 @@ export function ${commandFunction}(command: ${commandName}): void {}
 
 The implementation should be self explanatory. The util function `getSingleSource` is used to ensure that an aggregate card should only have one command as a source. If more than one is found a Cody error is returned. This way you can harden your hooks and validate event maps according to your own rules.
 
-Trigger Cody with the `Building` aggregate card in InspectIO and run exercise III once again: `docker-compose run --rm exercises npm run exercise3`
+Trigger Cody with the `Building` aggregate card in InspectIO and run exercise III once again: 
+
+`docker-compose run --rm exercises npm run exercise3`
 
 
 [[/images/node_cody_tutorial_succeeding_exercise_3.png|Succeeding Exercise 3]]
