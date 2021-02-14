@@ -21,7 +21,7 @@ Change the command hook in `cody-tutorial/cody-bot/src/hooks/onCommandHook.ts` l
 ```ts
 import {CodyHook} from "../board/code";
 import {Node} from "../board/graph";
-import {CodyResponse, CodyResponseType} from "../general/response";
+import {CodyResponse, CodyResponseType, isCodyError} from "../general/response";
 import {nodeNameToPascalCase} from "../utils/string";
 import {Context} from "./Context";
 import {writeFileSync} from "../utils/filesystem";
@@ -42,11 +42,10 @@ export const onCommandHook: CodyHook<Context> = async (command: Node, ctx: Conte
   const cmdFile = ctx.srcFolder + `/Command/${cmdFilename}`;
   let successDetails = 'Checklist\n\n';
 
-  // If utils should return something, a tuple is returned with second element being an Cody-Error-Response or null
-  const [commandMetadata, codyErrResponse] = parseJsonMetadata<{[prop: string]: string}>(command);
+  const commandMetadata = parseJsonMetadata<{[prop: string]: string}>(command);
 
-  if(codyErrResponse) {
-    return codyErrResponse;
+  if(isCodyError(commandMetadata)) {
+    return commandMetadata;
   }
 
   if(typeof commandMetadata !== 'object') {
@@ -77,7 +76,7 @@ ${properties}
   // Util functions return Cody-Error-Responses in case something went wrong
   const writeFileErr = writeFileSync(cmdFile, content);
 
-  if(writeFileErr) {
+  if(isCodyError(writeFileErr)) {
     return writeFileErr;
   }
 
