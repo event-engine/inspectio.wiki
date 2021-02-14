@@ -43,7 +43,7 @@ Open `src/hooks/onCommandHook.ts` in your favorite editor and copy this content 
 ```ts
 import {CodyHook} from "../board/code";
 import {Node} from "../board/graph";
-import {CodyResponse} from "../general/response";
+import {CodyResponse, isCodyError} from "../general/response";
 import {nodeNameToPascalCase} from "../utils/string";
 import {Context} from "./Context";
 import {writeFileSync} from "../utils/filesystem";
@@ -70,7 +70,7 @@ export interface ${cmdName} {}
   // Util functions return Cody-Error-Responses in case something went wrong
   const writeFileErr = writeFileSync(cmdFile, content);
 
-  if(writeFileErr) {
+  if(isCodyError(writeFileErr)) {
     return writeFileErr;
   }
 
