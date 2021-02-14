@@ -98,7 +98,7 @@ module.exports = CodyConfig;
 Finally let's restart **Cody** so that our changes take effect:
 
 ```bash
-docker-compose stop && docker-compose up -d --no-recreate
+docker-compose stop && docker-compose up -d
 ```
 
 _Please Note: Restarting the docker container is only needed because we've added a volume mount in docker-compose.yml. When adding or changing something in the Cody Bot source code a file watcher takes care of restarting the server._
