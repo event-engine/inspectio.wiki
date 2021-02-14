@@ -1,5 +1,7 @@
 InspectIO can connect to a coding bot called **Cody**. With its help you can generate working code from an event map. Check out the slide deck [From Event Storming to Working Code](http://slides.com/prooph/event-driven-development) for a quick overview. This tutorial guides you through the first steps. You'll learn the basics as well as customizing code generation to suit your needs.
 
+_This tutorial is also available for our [PHP Cody Bot](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial)_
+
 ## Preparation
 
 We've prepared a [repository](https://github.com/event-engine/ts-iio-cody-tutorial) containing some exercises. 
