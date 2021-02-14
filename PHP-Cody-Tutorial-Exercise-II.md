@@ -107,6 +107,6 @@ Once metadata is set we can trigger Cody again ...
 
 ## Recap Exercise II
 
-Cards on an InspectIO event map can have additional information set as metadata. By default metadata is stored in JSON format. Metadata itself is schemaless, meaning users are free to define any structure. In a Cody hook you have access to raw metadata and use it for advanced code generation. 
+Cards on an InspectIO event map can have additional information set as metadata. By default metadata is stored in JSON format. Metadata itself is schemaless, meaning users are free to define any structure. The structure can be defined and even be type checked using [Metadata Templates](https://github.com/event-engine/inspectio/wiki/Card-Metadata#card-metadata-templates). In a Cody hook you have access to raw metadata and use it for advanced code generation. 
 
 [Next - Exercise III](https://github.com/event-engine/inspectio/wiki/PHP-Cody-Tutorial-Exercise-III)
