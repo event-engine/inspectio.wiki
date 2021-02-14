@@ -114,7 +114,7 @@ export function ${commandFunction}(command: ${commandName}): void {}
 
 The implementation should be self explanatory. The util function `getSingleSource` is used to ensure that an aggregate card should only have one command as a source. If more than one is found a Cody error is returned. This way you can harden your hooks and validate event maps according to your own rules.
 
-Trigger Cody with the `Building` aggregate card in InspectIO and run exercise III once again: `docker-compose run --rm composer exercise3`
+Trigger Cody with the `Building` aggregate card in InspectIO and run exercise III once again: `docker-compose run --rm exercises npm run exercise3`
 
 
 [[/images/node_cody_tutorial_succeeding_exercise_3.png|Succeeding Exercise 3]]
