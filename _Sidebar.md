@@ -1,6 +1,6 @@
 ## InspectIO
 
-[Introduction Slides](https://slides.com/prooph/deck/fullscreen)
+[Introduction Slides](https://slides.com/prooph/event-driven-development/fullscreen)
 
 ### Board Workspace
 [Cards](https://github.com/event-engine/inspectio/wiki/Cards)
