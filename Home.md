@@ -13,7 +13,7 @@ The wiki documents key features of InspectIO and answers FAQs.
 
 ## Introduction Slides
 
-[From Event Storming to working code](https://slides.com/prooph/deck/fullscreen)
+[From Event Storming to working code](https://slides.com/prooph/event-driven-development/fullscreen)
 
 ## Free Version
 
