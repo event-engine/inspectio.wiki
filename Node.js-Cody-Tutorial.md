@@ -77,8 +77,6 @@ services:
 **Cody** is a proxy to your own code generation logic. More on that in a second. A central `codyconfig.ts` file tells **Cody** what to do when it receives tasks from InspectIO. As a first step we register the newly mounted `/exercises` directory in a _context object_ as a base path for all generated code files. Open `cody-bot/codyconfig.ts` and modify it like this:
 
 ```ts
-import {onCommandHook} from "./src/hooks/onCommandHook";
-
 const CodyConfig = {
   context: {
     srcFolder: '/exercises/src',
