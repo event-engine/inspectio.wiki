@@ -8,9 +8,12 @@ The wiki documents key features of InspectIO and answers FAQs.
 
 [![Join the chat at https://gitter.im/inspectio-chat/community](https://badges.gitter.im/inspectio-chat/community.svg)](https://gitter.im/inspectio-chat/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+## Event Storming and Modeling
+![Connect Cards](https://github.com/event-engine/inspectio/blob/master/assets/connect_with_arrow.gif)
+
 ## Introduction Slides
 
-<iframe src="https://slides.com/prooph/deck/embed" width="576" height="420" scrolling="no" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+[From Event Storming to working code](https://slides.com/prooph/deck/fullscreen)
 
 ## Free Version
 
