@@ -39,7 +39,7 @@ cd ..
 git clone https://github.com/event-engine/nodejs-inspectio-cody.git cody-bot
 cd cody-bot
 cp .env.dist .env # Adjust UID if needed
-docker-compose run --rm exercises npm install
+docker-compose run --rm cody npm install
 docker-compose up -d --no-recreate
 ``` 
 
