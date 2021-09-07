@@ -1,4 +1,4 @@
-InspectIO becomes prooph board
+**InspectIO becomes prooph board**
 
 We reach the end of the beta phase. During last year InspectIO has been used by different teams to improve their remote collaboration and modeling.
 We also introduced code generation through a connected coding bot called [Cody](https://github.com/event-engine/inspectio/wiki#cody-tutorial) and now
