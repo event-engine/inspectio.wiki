@@ -16,19 +16,25 @@ Therefore, we're going to change a few things in the next weeks. Here is a list 
 
 ## Rebranding Roadmap
 
-1. Switch the logo
+### 1. Switch the logo
 
 [[/images/prooph-board-logo.png|prooph board logo]]
 
-2. New domain
+### 2. New domain
 
 Move the app to [app.prooph-board.com](https://app.prooph-board.com). A permanent redirect will bet set up to point you to the correct location as soon as we're ready.
 We'll let you know about the change within the app. Please change your bookmarks after domain switch, since [inspect.event-engine.io](https://inspect.event-engine.io)
 will only server as a fallback for some weeks until the domain will expire.
 
-3. Move wiki to [wiki.prooph-board.com](https://wiki.prooph-board.com) and align documentation.
+### 3. Move wiki
 
-4. Publish a landing page at [prooph-board.com](https://prooph-board.com) to inform new users about the service, pricing and available coaching.
+Move wiki to [wiki.prooph-board.com](https://wiki.prooph-board.com) and align documentation.
+
+### 4. Landing Page
+
+Publish a landing page at [prooph-board.com](https://prooph-board.com) to inform new users about the service, pricing and available coaching.
+
+### Questions?
 
 If you have further questions feel free to reach out via email or in the community chat!
 
