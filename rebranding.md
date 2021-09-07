@@ -22,7 +22,7 @@ Therefore, we're going to change a few things in the next weeks. Here is a list 
 
 2. New domain
 
-Move the app to [app.prooph-board.com](https://app.prooph-board.com). A permanent redirect will bet set up to point you to the correct location as soon as we ready.
+Move the app to [app.prooph-board.com](https://app.prooph-board.com). A permanent redirect will bet set up to point you to the correct location as soon as we're ready.
 We'll let you know about the change within the app. Please change your bookmarks after domain switch, since [inspect.event-engine.io](https://inspect.event-engine.io)
 will only server as a fallback for some weeks until the domain will expire.
 
